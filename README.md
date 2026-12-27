@@ -1,25 +1,35 @@
-Medication Reminder Sample App
-==============================
+# Medication Reminder
 
-This app reminds individuals or their caregivers of upcoming and missed medications.
+A modern Android sample app that reminds individuals or caregivers of upcoming and missed medications.
 
-The view defaults to the current date. All medications for the selected day are displayed and ordered by time.
+## Features
 
-Beginning 5 minutes prior to medication time, a button will be enabled to mark the medication as completed.
+- Displays today's medications ordered by time.
+- Shows upcoming, due, taken, and missed states with color-coded cards.
+- Enables the **Taken** action during the five-minute window around the dose time.
+- Posts a chime notification at dose time and a louder alarm-sound notification five minutes later.
+- Persists medications locally with DataStore and restores alarms after reboot.
 
-At medication time there will be a chime sound and alert of which medication to take along with the dosage.
+## Technology stack
 
-5 minutes after medication time there will be a louder, more annoying sound and the medication will be marked as missed.
+- Kotlin and Gradle Kotlin DSL
+- Android Gradle Plugin 8.7.3 and Gradle 8.9
+- Jetpack Compose and Material 3
+- DataStore with kotlinx.serialization
+- AlarmManager, BroadcastReceiver, and NotificationCompat
+- JUnit 4 unit tests
 
-There should be a visual indicator to differentiate between an upcoming medication, one that should be taken within +/-5 mins and one that has been missed.
+## Getting started
 
-### Technology Stack
-* Volley 
-* ButterKnife 
+1. Install Android Studio with Android SDK 35.
+2. Clone this repository.
+3. Open the project in Android Studio and let Gradle sync.
+4. Run the app on a device or emulator with API 26 or newer.
 
-### Getting Started
+On Android 13 or newer, grant notification permission when prompted. On Android 12 or newer, enable exact alarms from the in-app banner to keep the five-minute reminder window precise; otherwise reminders use inexact delivery.
 
-1. Install Android Studio
-2. Clone this repository
-3. Open the workspace
-4. Run the project
+## Tests
+
+```bash
+./gradlew test
+```

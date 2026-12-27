@@ -1,20 +1,7 @@
 <resources>
     <string name="app_name">Medication Reminder</string>
-    <string name="add_medication">Add Medication</string>
-    <string name="empty_medications">No medications for today. Tap Add Medication to get started.</string>
-    <string name="medication_name_dosage">%1$s (%2$s)</string>
-    <string name="medication_mark_taken">Taken</string>
-    <string name="medication_taken">Taken ✓</string>
-    <string name="status_upcoming">Upcoming</string>
-    <string name="status_ready">Due now — tap Taken</string>
-    <string name="status_taken">Taken</string>
-    <string name="status_missed">Missed</string>
-    <string name="name_hint">Medication name</string>
-    <string name="dosage_hint">Dosage (e.g. 500mg)</string>
-    <string name="time_label">Reminder time</string>
-    <string name="save">Save</string>
-    <string name="error_name_required">Name is required</string>
-    <string name="medication_saved">Medication saved</string>
+    <string name="notification_channel_name">Medication reminders</string>
+    <string name="notification_channel_description">Alerts for due and missed medications</string>
     <string name="notification_due_title">Medication due</string>
     <string name="notification_due_text">Time to take %1$s (%2$s)</string>
     <string name="notification_missed_title">Medication missed</string>
